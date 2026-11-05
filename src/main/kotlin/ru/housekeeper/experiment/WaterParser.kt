@@ -135,7 +135,7 @@ private fun filterByCustomRules(number: String, oldValue: BigDecimal, newValue: 
     //110
     if (number == "816575") plus(customValue, oldValue, newValue, BigDecimal(0.5))
     //111
-    if (number == "770279") plus(customValue, oldValue, newValue, BigDecimal(2))
+    if (number == "770279") plus(customValue, oldValue, newValue, BigDecimal(0))
     //112
     if (number == "770268") plus(customValue, oldValue, newValue, BigDecimal(10))
     //113
@@ -416,7 +416,6 @@ private fun filterByCustomRules(number: String, oldValue: BigDecimal, newValue: 
             "852925",
             "770270",
             "857834",
-            "770279",
             "863973",
             "875679",
             "864052",
