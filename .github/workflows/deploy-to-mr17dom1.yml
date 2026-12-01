@@ -43,6 +43,8 @@ jobs:
     name: Deploy to Ubuntu Server
     needs: build
     runs-on: ubuntu-latest
+    env:
+      DEPLOY_HOST_PORT: 2222
 
     steps:
       - name: Set short Git SHA for deploy
@@ -80,6 +82,7 @@ jobs:
         uses: appleboy/scp-action@v0.1.7
         with:
           host: ${{ secrets.MR17_HOST_IP }}
+          port: ${{ env.DEPLOY_HOST_PORT }}
           username: ${{ secrets.MR17_HOST_USERNAME }}
           key: ${{ secrets.MR17_HOST_KEY }}
           source: ".env, docker-compose.yml"
@@ -89,6 +92,7 @@ jobs:
         uses: appleboy/ssh-action@v1.2.2
         with:
           host: ${{ secrets.MR17_HOST_IP }}
+          port: ${{ env.DEPLOY_HOST_PORT }}
           username: ${{ secrets.MR17_HOST_USERNAME }}
           key: ${{ secrets.MR17_HOST_KEY }}
           script: |
