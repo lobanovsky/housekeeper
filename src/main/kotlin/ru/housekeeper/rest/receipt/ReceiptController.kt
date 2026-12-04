@@ -105,8 +105,8 @@ class ReceiptController(
         @RequestParam year: Int,
         @RequestParam month: Int,
     ): ResponseEntity<ByteArray> {
-        val apartmentNumbers = listOf(18, 33, 34, 66, 70, 71, 80, 93, 96, 104, 108, 115, 118, 120, 122, 124, 126, 140, 141)
-        val parkingNumbers = listOf(1, 8, 9, 10, 13, 14, 18, 43, 44, 102, 103, 141)
+        val apartmentNumbers = listOf(18, 19, 33, 34, 54, 66, 70, 71, 80, 81, 84, 93, 96, 104, 108, 115, 118, 120, 122, 124, 126, 140, 141)
+        val parkingNumbers = listOf(1, 8, 9, 10, 13, 14, 18, 43, 44, 70, 102, 103, 141)
 
         val pdfsToMerge = mutableListOf<ByteArray>()
 
